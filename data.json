@@ -1,60 +1,60 @@
 {
-  "taco_score": 26.6,
-  "updated_at": "2026-12-07T08:45:19Z",
+  "taco_score": 28.1,
+  "updated_at": "2026-12-08T03:40:42Z",
   "components": {
     "T": {
       "value": 0.22,
-      "y10": 5.08,
-      "y2": 4.86,
-      "date": "12/03/2026",
+      "y10": 5.01,
+      "y2": 4.79,
+      "date": "12/07/2026",
       "source": "Treasury.gov",
       "score": 51.2,
       "weight": 0.25,
       "display": "+0.22%"
     },
     "A": {
-      "value": 22.24,
-      "date": "2026-12-07",
+      "value": 23.26,
+      "date": "2026-12-08",
       "source": "Yahoo Finance",
-      "score": 26.7,
+      "score": 29.8,
       "weight": 0.3,
-      "display": "22.24"
+      "display": "23.26"
     },
     "C": {
       "value": 1.0,
-      "hyg_price": 76.35,
-      "hyg_yield": 5.5,
-      "date": "2026-12-07",
+      "hyg_price": 76.16,
+      "hyg_yield": 5.51,
+      "date": "2026-12-08",
       "source": "Yahoo Finance (HYG proxy)",
       "score": 0,
       "weight": 0.25,
       "display": "1.00%"
     },
     "O": {
-      "value": 28.7,
+      "value": 31.8,
       "components": {
-        "vix_ratio": 0.987,
-        "vix_stress": 33.2,
-        "drawdown_pct": 6.55,
-        "drawdown_stress": 26.2,
-        "spy_current": 728.08,
+        "vix_ratio": 0.977,
+        "vix_stress": 32.0,
+        "drawdown_pct": 7.44,
+        "drawdown_stress": 29.8,
+        "spy_current": 721.14,
         "spy_52w_high": 779.09,
-        "weekly_return": 0.0,
-        "breadth_stress": 25.0,
-        "composite": 28.7
+        "weekly_return": -0.95,
+        "breadth_stress": 34.5,
+        "composite": 31.8
       },
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Composite (VIX term structure + SPY drawdown + breadth)",
-      "score": 28.7,
+      "score": 31.8,
       "weight": 0.2,
-      "display": "28.7/100"
+      "display": "31.8/100"
     }
   },
   "scores": {
     "T": 51.2,
-    "A": 26.7,
+    "A": 29.8,
     "C": 0,
-    "O": 28.7
+    "O": 31.8
   },
   "signal": {
     "level": "cool",
