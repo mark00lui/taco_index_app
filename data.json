@@ -1,6 +1,6 @@
 {
-  "taco_score": 26.2,
-  "updated_at": "2026-12-09T00:52:05Z",
+  "taco_score": 27.5,
+  "updated_at": "2026-12-09T11:50:06Z",
   "components": {
     "T": {
       "value": 0.18,
@@ -13,12 +13,12 @@
       "display": "+0.18%"
     },
     "A": {
-      "value": 21.83,
+      "value": 22.64,
       "date": "2026-12-09",
       "source": "Yahoo Finance",
-      "score": 25.5,
+      "score": 27.9,
       "weight": 0.3,
-      "display": "21.83"
+      "display": "22.64"
     },
     "C": {
       "value": 1.0,
@@ -31,30 +31,30 @@
       "display": "1.00%"
     },
     "O": {
-      "value": 26.9,
+      "value": 29.7,
       "components": {
-        "vix_ratio": 0.957,
-        "vix_stress": 29.2,
+        "vix_ratio": 0.992,
+        "vix_stress": 33.9,
         "drawdown_pct": 7.02,
         "drawdown_stress": 28.1,
         "spy_current": 724.36,
         "spy_52w_high": 779.09,
-        "weekly_return": 0.45,
-        "breadth_stress": 21.7,
-        "composite": 26.9
+        "weekly_return": 0.0,
+        "breadth_stress": 25.0,
+        "composite": 29.7
       },
       "date": "2026-12-09",
       "source": "Composite (VIX term structure + SPY drawdown + breadth)",
-      "score": 26.9,
+      "score": 29.7,
       "weight": 0.2,
-      "display": "26.9/100"
+      "display": "29.7/100"
     }
   },
   "scores": {
     "T": 52.8,
-    "A": 25.5,
+    "A": 27.9,
     "C": 0,
-    "O": 26.9
+    "O": 29.7
   },
   "signal": {
     "level": "cool",
