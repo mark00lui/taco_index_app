@@ -1,60 +1,60 @@
 {
-  "taco_score": 27.5,
-  "updated_at": "2026-12-09T11:50:06Z",
+  "taco_score": 25.6,
+  "updated_at": "2026-12-10T05:08:01Z",
   "components": {
     "T": {
-      "value": 0.18,
-      "y10": 5.01,
-      "y2": 4.83,
-      "date": "12/08/2026",
+      "value": 0.14,
+      "y10": 4.92,
+      "y2": 4.78,
+      "date": "12/09/2026",
       "source": "Treasury.gov",
-      "score": 52.8,
+      "score": 54.4,
       "weight": 0.25,
-      "display": "+0.18%"
+      "display": "+0.14%"
     },
     "A": {
-      "value": 22.64,
-      "date": "2026-12-09",
+      "value": 20.73,
+      "date": "2026-12-10",
       "source": "Yahoo Finance",
-      "score": 27.9,
+      "score": 22.2,
       "weight": 0.3,
-      "display": "22.64"
+      "display": "20.73"
     },
     "C": {
       "value": 1.0,
-      "hyg_price": 76.21,
-      "hyg_yield": 5.51,
-      "date": "2026-12-09",
+      "hyg_price": 76.34,
+      "hyg_yield": 5.5,
+      "date": "2026-12-10",
       "source": "Yahoo Finance (HYG proxy)",
       "score": 0,
       "weight": 0.25,
       "display": "1.00%"
     },
     "O": {
-      "value": 29.7,
+      "value": 26.8,
       "components": {
-        "vix_ratio": 0.992,
-        "vix_stress": 33.9,
-        "drawdown_pct": 7.02,
-        "drawdown_stress": 28.1,
-        "spy_current": 724.36,
+        "vix_ratio": 0.939,
+        "vix_stress": 26.8,
+        "drawdown_pct": 6.97,
+        "drawdown_stress": 27.9,
+        "spy_current": 724.75,
         "spy_52w_high": 779.09,
         "weekly_return": 0.0,
         "breadth_stress": 25.0,
-        "composite": 29.7
+        "composite": 26.8
       },
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Composite (VIX term structure + SPY drawdown + breadth)",
-      "score": 29.7,
+      "score": 26.8,
       "weight": 0.2,
-      "display": "29.7/100"
+      "display": "26.8/100"
     }
   },
   "scores": {
-    "T": 52.8,
-    "A": 27.9,
+    "T": 54.4,
+    "A": 22.2,
     "C": 0,
-    "O": 29.7
+    "O": 26.8
   },
   "signal": {
     "level": "cool",
