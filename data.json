@@ -1,64 +1,64 @@
 {
-  "taco_score": 30.8,
-  "updated_at": "2026-12-11T15:33:08Z",
+  "taco_score": 28.8,
+  "updated_at": "2026-12-12T07:07:47Z",
   "components": {
     "T": {
-      "value": 0.15,
-      "y10": 4.93,
-      "y2": 4.78,
-      "date": "12/10/2026",
+      "value": 0.14,
+      "y10": 4.88,
+      "y2": 4.74,
+      "date": "12/11/2026",
       "source": "Treasury.gov",
-      "score": 54.0,
+      "score": 54.4,
       "weight": 0.25,
-      "display": "+0.15%"
+      "display": "+0.14%"
     },
     "A": {
-      "value": 25.42,
-      "date": "2026-12-11",
+      "value": 23.25,
+      "date": "2026-12-12",
       "source": "Yahoo Finance",
-      "score": 36.3,
+      "score": 29.8,
       "weight": 0.3,
-      "display": "25.42"
+      "display": "23.25"
     },
     "C": {
       "value": 1.0,
-      "hyg_price": 76.09,
+      "hyg_price": 76.12,
       "hyg_yield": 5.52,
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "source": "Yahoo Finance (HYG proxy)",
       "score": 0,
       "weight": 0.25,
       "display": "1.00%"
     },
     "O": {
-      "value": 32.2,
+      "value": 31.4,
       "components": {
-        "vix_ratio": 1.0,
-        "vix_stress": 34.9,
-        "drawdown_pct": 9.24,
-        "drawdown_stress": 37.0,
-        "spy_current": 707.12,
+        "vix_ratio": 0.96,
+        "vix_stress": 29.7,
+        "drawdown_pct": 9.47,
+        "drawdown_stress": 37.9,
+        "spy_current": 705.29,
         "spy_52w_high": 779.09,
-        "weekly_return": 0.51,
-        "breadth_stress": 21.1,
-        "composite": 32.2
+        "weekly_return": 0.0,
+        "breadth_stress": 25.0,
+        "composite": 31.4
       },
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "source": "Composite (VIX term structure + SPY drawdown + breadth)",
-      "score": 32.2,
+      "score": 31.4,
       "weight": 0.2,
-      "display": "32.2/100"
+      "display": "31.4/100"
     }
   },
   "scores": {
-    "T": 54.0,
-    "A": 36.3,
+    "T": 54.4,
+    "A": 29.8,
     "C": 0,
-    "O": 32.2
+    "O": 31.4
   },
   "signal": {
-    "level": "low",
-    "zh": "TACO 原味模式",
-    "action": "中性偏空"
+    "level": "cool",
+    "zh": "TACO 冰鎮模式",
+    "action": "市場過熱"
   }
 }
