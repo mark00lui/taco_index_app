@@ -1,6 +1,6 @@
 {
   "taco_score": 28.8,
-  "updated_at": "2026-12-12T14:58:44Z",
+  "updated_at": "2026-12-13T05:39:58Z",
   "components": {
     "T": {
       "value": 0.14,
@@ -14,7 +14,7 @@
     },
     "A": {
       "value": 23.25,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "source": "Yahoo Finance",
       "score": 29.8,
       "weight": 0.3,
@@ -24,7 +24,7 @@
       "value": 1.0,
       "hyg_price": 76.12,
       "hyg_yield": 5.52,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "source": "Yahoo Finance (HYG proxy)",
       "score": 0,
       "weight": 0.25,
@@ -43,7 +43,7 @@
         "breadth_stress": 25.0,
         "composite": 31.4
       },
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "source": "Composite (VIX term structure + SPY drawdown + breadth)",
       "score": 31.4,
       "weight": 0.2,
