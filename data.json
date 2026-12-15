@@ -1,64 +1,64 @@
 {
-  "taco_score": 28.4,
-  "updated_at": "2026-12-14T14:41:39Z",
+  "taco_score": 30.4,
+  "updated_at": "2026-12-15T11:33:49Z",
   "components": {
     "T": {
       "value": 0.14,
-      "y10": 4.88,
-      "y2": 4.74,
-      "date": "12/11/2026",
+      "y10": 4.86,
+      "y2": 4.72,
+      "date": "12/14/2026",
       "source": "Treasury.gov",
       "score": 54.4,
       "weight": 0.25,
       "display": "+0.14%"
     },
     "A": {
-      "value": 23.24,
-      "date": "2026-12-14",
+      "value": 24.12,
+      "date": "2026-12-15",
       "source": "Yahoo Finance",
-      "score": 29.7,
+      "score": 32.4,
       "weight": 0.3,
-      "display": "23.24"
+      "display": "24.12"
     },
     "C": {
       "value": 1.0,
-      "hyg_price": 76.14,
+      "hyg_price": 76.1,
       "hyg_yield": 5.52,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "Yahoo Finance (HYG proxy)",
       "score": 0,
       "weight": 0.25,
       "display": "1.00%"
     },
     "O": {
-      "value": 29.2,
+      "value": 35.7,
       "components": {
-        "vix_ratio": 0.96,
-        "vix_stress": 29.6,
-        "drawdown_pct": 8.85,
-        "drawdown_stress": 35.4,
-        "spy_current": 710.14,
+        "vix_ratio": 0.962,
+        "vix_stress": 30.0,
+        "drawdown_pct": 10.48,
+        "drawdown_stress": 41.9,
+        "spy_current": 697.43,
         "spy_52w_high": 779.09,
-        "weekly_return": 0.68,
-        "breadth_stress": 19.9,
-        "composite": 29.2
+        "weekly_return": -1.11,
+        "breadth_stress": 36.1,
+        "composite": 35.7
       },
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "Composite (VIX term structure + SPY drawdown + breadth)",
-      "score": 29.2,
+      "score": 35.7,
       "weight": 0.2,
-      "display": "29.2/100"
+      "display": "35.7/100"
     }
   },
   "scores": {
     "T": 54.4,
-    "A": 29.7,
+    "A": 32.4,
     "C": 0,
-    "O": 29.2
+    "O": 35.7
   },
   "signal": {
-    "level": "cool",
-    "zh": "TACO 冰鎮模式",
-    "action": "市場過熱"
+    "level": "low",
+    "zh": "TACO 原味模式",
+    "action": "中性偏空"
   }
 }
