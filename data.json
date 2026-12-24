@@ -1,29 +1,29 @@
 {
-  "taco_score": 20.6,
-  "updated_at": "2026-12-24T06:32:25Z",
+  "taco_score": 19.2,
+  "updated_at": "2026-12-24T20:04:22Z",
   "components": {
     "T": {
-      "value": 0.17,
-      "y10": 5.03,
-      "y2": 4.86,
-      "date": "12/23/2026",
+      "value": 0.19,
+      "y10": 5.04,
+      "y2": 4.85,
+      "date": "12/24/2026",
       "source": "Treasury.gov",
-      "score": 53.2,
+      "score": 52.4,
       "weight": 0.25,
-      "display": "+0.17%"
+      "display": "+0.19%"
     },
     "A": {
-      "value": 15.68,
+      "value": 14.82,
       "date": "2026-12-24",
       "source": "Yahoo Finance",
-      "score": 11.4,
+      "score": 9.6,
       "weight": 0.3,
-      "display": "15.68"
+      "display": "14.82"
     },
     "C": {
       "value": 1.0,
-      "hyg_price": 76.2,
-      "hyg_yield": 5.51,
+      "hyg_price": 76.37,
+      "hyg_yield": 5.5,
       "date": "2026-12-24",
       "source": "Yahoo Finance (HYG proxy)",
       "score": 0,
@@ -31,30 +31,30 @@
       "display": "1.00%"
     },
     "O": {
-      "value": 19.4,
+      "value": 16.2,
       "components": {
-        "vix_ratio": 0.818,
-        "vix_stress": 12.9,
-        "drawdown_pct": 5.73,
-        "drawdown_stress": 22.9,
-        "spy_current": 734.44,
+        "vix_ratio": 0.792,
+        "vix_stress": 11.1,
+        "drawdown_pct": 4.99,
+        "drawdown_stress": 19.9,
+        "spy_current": 740.23,
         "spy_52w_high": 779.09,
-        "weekly_return": 0.0,
-        "breadth_stress": 25.0,
-        "composite": 19.4
+        "weekly_return": 0.79,
+        "breadth_stress": 19.1,
+        "composite": 16.2
       },
       "date": "2026-12-24",
       "source": "Composite (VIX term structure + SPY drawdown + breadth)",
-      "score": 19.4,
+      "score": 16.2,
       "weight": 0.2,
-      "display": "19.4/100"
+      "display": "16.2/100"
     }
   },
   "scores": {
-    "T": 53.2,
-    "A": 11.4,
+    "T": 52.4,
+    "A": 9.6,
     "C": 0,
-    "O": 19.4
+    "O": 16.2
   },
   "signal": {
     "level": "cool",
