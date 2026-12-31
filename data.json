@@ -1,29 +1,29 @@
 {
-  "taco_score": 21.3,
-  "updated_at": "2026-12-31T07:02:24Z",
+  "taco_score": 22.9,
+  "updated_at": "2026-12-31T20:58:15Z",
   "components": {
     "T": {
       "value": 0.23,
-      "y10": 5.06,
-      "y2": 4.83,
-      "date": "12/30/2026",
+      "y10": 5.21,
+      "y2": 4.98,
+      "date": "12/31/2026",
       "source": "Treasury.gov",
       "score": 50.8,
       "weight": 0.25,
       "display": "+0.23%"
     },
     "A": {
-      "value": 16.82,
+      "value": 17.91,
       "date": "2026-12-31",
       "source": "Yahoo Finance",
-      "score": 13.6,
+      "score": 15.8,
       "weight": 0.3,
-      "display": "16.82"
+      "display": "17.91"
     },
     "C": {
       "value": 1.0,
-      "hyg_price": 76.08,
-      "hyg_yield": 5.52,
+      "hyg_price": 75.61,
+      "hyg_yield": 5.56,
       "date": "2026-12-31",
       "source": "Yahoo Finance (HYG proxy)",
       "score": 0,
@@ -31,30 +31,30 @@
       "display": "1.00%"
     },
     "O": {
-      "value": 22.7,
+      "value": 27.3,
       "components": {
-        "vix_ratio": 0.88,
-        "vix_stress": 19.0,
-        "drawdown_pct": 6.35,
-        "drawdown_stress": 25.4,
-        "spy_current": 729.61,
+        "vix_ratio": 0.9,
+        "vix_stress": 21.7,
+        "drawdown_pct": 7.21,
+        "drawdown_stress": 28.9,
+        "spy_current": 722.89,
         "spy_52w_high": 779.09,
-        "weekly_return": 0.0,
-        "breadth_stress": 25.0,
-        "composite": 22.7
+        "weekly_return": -0.92,
+        "breadth_stress": 34.2,
+        "composite": 27.3
       },
       "date": "2026-12-31",
       "source": "Composite (VIX term structure + SPY drawdown + breadth)",
-      "score": 22.7,
+      "score": 27.3,
       "weight": 0.2,
-      "display": "22.7/100"
+      "display": "27.3/100"
     }
   },
   "scores": {
     "T": 50.8,
-    "A": 13.6,
+    "A": 15.8,
     "C": 0,
-    "O": 22.7
+    "O": 27.3
   },
   "signal": {
     "level": "cool",
